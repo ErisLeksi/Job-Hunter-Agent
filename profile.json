@@ -1,0 +1,31 @@
+{
+  "candidate_summary": "Early-career software developer based in Kitchener, ON seeking junior, associate, or new-grad engineering roles.",
+  "target_roles": [
+    "Junior Software Developer",
+    "Associate Software Engineer",
+    "Backend / Full Stack Developer",
+    "Junior Data / Cloud Engineer"
+  ],
+  "skills": [
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "SQL",
+    "Git",
+    "REST APIs"
+  ],
+  "allowed_regions": [
+    "Ontario",
+    "PEI",
+    "Nova Scotia",
+    "New Brunswick",
+    "Saskatchewan",
+    "Canada Remote"
+  ],
+  "dealbreakers": [
+    "Requires 3+ years of full-time professional experience",
+    "Restricted to residents of BC, Quebec, Alberta, or US-only",
+    "Requires Master's or PhD enrollment",
+    "Requires active government security clearance"
+  ]
+}
