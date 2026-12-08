@@ -97,3 +97,86 @@
 2026-12-08 14:14:50,908 [INFO] --- Completed Stage: 4. Telegram Dispatch in 0.62s ---
 2026-12-08 14:14:50,909 [INFO] Pipeline cycle finished in 218.21s.
 
+2026-12-08 14:30:50,633 [INFO] ==================================================
+2026-12-08 14:30:50,633 [INFO] Job Hunter Agent Pipeline Started @ 2026-12-08 14:30:50
+2026-12-08 14:30:50,634 [INFO] ==================================================
+2026-12-08 14:30:50,634 [INFO] --- Starting Stage: 1. Ingestion (collector.py) ---
+2026-12-08 14:31:09,543 [INFO]   [collector.py] === Starting Collector Across Target Boards ===
+2026-12-08 14:31:09,544 [INFO]   [collector.py] 
+2026-12-08 14:31:09,544 [INFO]   [collector.py] [*] Querying LinkedIn, Indeed, and Glassdoor for 'Software Developer'...
+2026-12-08 14:31:09,544 [INFO]   [collector.py] [*] Querying Google for Jobs listings...
+2026-12-08 14:31:09,544 [INFO]   [collector.py] [*] Querying Wellfound startup openings...
+2026-12-08 14:31:09,545 [INFO]   [collector.py] [*] Querying Canada Job Bank Atom Feed...
+2026-12-08 14:31:09,545 [INFO]   [collector.py] [*] Querying Greenhouse ATS company boards...
+2026-12-08 14:31:09,545 [INFO]   [collector.py] 
+2026-12-08 14:31:09,545 [INFO]   [collector.py] [Done] Total new unique postings saved into database: 14
+2026-12-08 14:31:09,546 [WARNING]   [collector.py STDERR] 2026-12-08 14:30:55,784 - ERROR - JobSpy:LinkedIn - LinkedIn response status code 429
+2026-12-08 14:31:09,546 [INFO] --- Completed Stage: 1. Ingestion in 18.91s ---
+2026-12-08 14:31:09,546 [INFO] --- Starting Stage: 2. Tier-1 Heuristic Filter (matcher.py) ---
+2026-12-08 14:34:21,722 [INFO]   [matcher.py] [*] Running deep evaluation on 3556 listings...
+2026-12-08 14:34:21,722 [INFO]   [matcher.py] 
+2026-12-08 14:34:21,722 [INFO]   [matcher.py] === Matching Complete ===
+2026-12-08 14:34:21,724 [INFO]   [matcher.py] ✅ Approved / High-Confidence Matches: 182
+2026-12-08 14:34:21,724 [INFO]   [matcher.py] ❌ Pruned / Filtered Roles: 3374
+2026-12-08 14:34:21,724 [INFO] --- Completed Stage: 2. Tier-1 Heuristic Filter in 192.18s ---
+2026-12-08 14:34:21,724 [ERROR] [3. Tier-2 AI Reasoning Agent] Missing file: ai_evaluator.py
+2026-12-08 14:34:21,725 [WARNING] AI evaluation reported errors, continuing to check un-notified matches...
+2026-12-08 14:34:21,725 [INFO] --- Starting Stage: 4. Telegram Dispatch (notifier.py) ---
+2026-12-08 14:34:22,384 [INFO]   [notifier.py] [*] No new un-notified jobs found with score >= 80.
+2026-12-08 14:34:22,384 [INFO] --- Completed Stage: 4. Telegram Dispatch in 0.66s ---
+2026-12-08 14:34:22,385 [INFO] Pipeline cycle finished in 211.75s.
+
+2026-12-08 14:36:05,877 [INFO] ==================================================
+2026-12-08 14:36:05,877 [INFO] Job Hunter Agent Pipeline Started @ 2026-12-08 14:36:05
+2026-12-08 14:36:05,878 [INFO] ==================================================
+2026-12-08 14:36:05,879 [INFO] --- Starting Stage: 1. Ingestion (collector.py) ---
+2026-12-08 14:36:31,140 [INFO]   [collector.py] === Starting Collector Across Target Boards ===
+2026-12-08 14:36:31,140 [INFO]   [collector.py] 
+2026-12-08 14:36:31,140 [INFO]   [collector.py] [*] Querying LinkedIn, Indeed, and Glassdoor for 'Software Developer'...
+2026-12-08 14:36:31,141 [INFO]   [collector.py] [*] Querying Google for Jobs listings...
+2026-12-08 14:36:31,141 [INFO]   [collector.py] [*] Querying Wellfound startup openings...
+2026-12-08 14:36:31,141 [INFO]   [collector.py] [*] Querying Canada Job Bank Atom Feed...
+2026-12-08 14:36:31,141 [INFO]   [collector.py] [*] Querying Greenhouse ATS company boards...
+2026-12-08 14:36:31,142 [INFO]   [collector.py] 
+2026-12-08 14:36:31,142 [INFO]   [collector.py] [Done] Total new unique postings saved into database: 13
+2026-12-08 14:36:31,142 [INFO] --- Completed Stage: 1. Ingestion in 25.26s ---
+2026-12-08 14:36:31,142 [INFO] --- Starting Stage: 2. Tier-1 Heuristic Filter (matcher.py) ---
+2026-12-08 14:39:43,719 [INFO]   [matcher.py] [*] Running deep evaluation on 3569 listings...
+2026-12-08 14:39:43,720 [INFO]   [matcher.py] 
+2026-12-08 14:39:43,720 [INFO]   [matcher.py] === Matching Complete ===
+2026-12-08 14:39:43,720 [INFO]   [matcher.py] ✅ Approved / High-Confidence Matches: 185
+2026-12-08 14:39:43,720 [INFO]   [matcher.py] ❌ Pruned / Filtered Roles: 3384
+2026-12-08 14:39:43,720 [INFO] --- Completed Stage: 2. Tier-1 Heuristic Filter in 192.58s ---
+2026-12-08 14:39:43,721 [ERROR] [3. Tier-2 AI Reasoning Agent] Missing file: ai_evaluator.py
+2026-12-08 14:39:43,721 [WARNING] AI evaluation reported errors, continuing to check un-notified matches...
+2026-12-08 14:39:43,721 [INFO] --- Starting Stage: 4. Telegram Dispatch (notifier.py) ---
+2026-12-08 14:39:44,302 [INFO]   [notifier.py] [*] No new un-notified jobs found with score >= 80.
+2026-12-08 14:39:44,303 [INFO] --- Completed Stage: 4. Telegram Dispatch in 0.58s ---
+2026-12-08 14:39:44,303 [INFO] Pipeline cycle finished in 218.43s.
+
+2026-12-08 14:44:39,909 [INFO] ==================================================
+2026-12-08 14:44:39,910 [INFO] Job Hunter Agent started @ 2026-12-08 14:44:39
+2026-12-08 14:44:39,910 [INFO] ==================================================
+2026-12-08 14:44:39,911 [INFO] --- Starting 1. Ingestion (collector.py) ---
+2026-12-08 14:45:09,122 [INFO]   [collector.py] === Starting Collector Across Target Boards ===
+2026-12-08 14:45:09,122 [INFO]   [collector.py] [*] Querying LinkedIn, Indeed, and Glassdoor for 'Software Developer'...
+2026-12-08 14:45:09,123 [INFO]   [collector.py] [*] Querying Google for Jobs listings...
+2026-12-08 14:45:09,123 [INFO]   [collector.py] [*] Querying Wellfound startup openings...
+2026-12-08 14:45:09,123 [INFO]   [collector.py] [*] Querying Canada Job Bank Atom Feed...
+2026-12-08 14:45:09,123 [INFO]   [collector.py] [*] Querying Greenhouse ATS company boards...
+2026-12-08 14:45:09,124 [INFO]   [collector.py] [Done] Total new unique postings saved into database: 5
+2026-12-08 14:45:09,124 [WARNING]   [collector.py STDERR] 2026-12-08 14:44:50,890 - ERROR - JobSpy:LinkedIn - LinkedIn response status code 429
+2026-12-08 14:45:09,124 [INFO] --- Completed 1. Ingestion in 29.21s ---
+2026-12-08 14:45:09,124 [INFO] --- Starting 2. Tier-1 Filter (matcher.py) ---
+2026-12-08 14:48:38,172 [INFO]   [matcher.py] [*] Running deep evaluation on 3574 listings...
+2026-12-08 14:48:38,172 [INFO]   [matcher.py] === Matching Complete ===
+2026-12-08 14:48:38,173 [INFO]   [matcher.py] ✅ Approved / High-Confidence Matches: 184
+2026-12-08 14:48:38,173 [INFO]   [matcher.py] ❌ Pruned / Filtered Roles: 3390
+2026-12-08 14:48:38,173 [INFO] --- Completed 2. Tier-1 Filter in 209.05s ---
+2026-12-08 14:48:38,174 [INFO] --- Starting 3. Tier-2 AI Evaluator (aiEvaluator.py) ---
+2026-12-08 14:48:41,727 [INFO]   [aiEvaluator.py] [*] No new Tier-1 candidates awaiting AI evaluation.
+2026-12-08 14:48:41,728 [INFO] --- Completed 3. Tier-2 AI Evaluator in 3.55s ---
+2026-12-08 14:48:41,728 [INFO] --- Starting 4. Telegram Notifier (notifier.py) ---
+2026-12-08 14:48:42,537 [INFO]   [notifier.py] [*] No new un-notified jobs found with score >= 80.
+2026-12-08 14:48:42,537 [INFO] --- Completed 4. Telegram Notifier in 0.81s ---
+2026-12-08 14:48:42,538 [INFO] Pipeline finished in 242.63s.
